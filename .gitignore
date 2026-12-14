@@ -1,0 +1,24 @@
+# Simulation outputs
+build/
+work/
+*.cf
+*.o
+*.ghw
+*.vcd
+transcript
+vsim.wlf
+
+# Quartus project outputs
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.sof
+*.pof
